@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>TechNova - Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Acasă</a>
+  <a href="produse.html">Produse</a>
+  <a href="cos.html">Coș</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section class="section">
+  <h1>Contact și personalizare</h1>
+
+  <div class="card big">
+    <h2>Personalizare site</h2>
+
+    <label>Culoare fundal:</label>
+    <input type="color" value="#f4f6f8" onchange="setBg(this.value)" onclick="track('Schimbare fundal')">
+
+    <label>Culoare text:</label>
+    <input type="color" value="#111111" onchange="setText(this.value)" onclick="track('Schimbare text')">
+
+    <br><br>
+    <button onclick="resetTheme()">Resetează culorile</button>
+  </div>
+
+  <div class="card big">
+    <h2>Formular contact</h2>
+
+    <form onsubmit="return validateContact()">
+      <input id="contactName" type="text" placeholder="Nume">
+      <input id="contactEmail" type="text" placeholder="Email">
+      <textarea id="message" placeholder="Mesaj"></textarea>
+
+      <button type="submit">Trimite mesaj</button>
+    </form>
+
+    <p id="contactErr"></p>
+  </div>
+
+  <div class="card big">
+    <h2>Statistici accesare controale</h2>
+    <div id="stats"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

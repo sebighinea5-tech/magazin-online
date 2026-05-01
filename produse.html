@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>TechNova - Produse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Acasă</a>
+  <a href="produse.html">Produse</a>
+  <a href="cos.html">Coș</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section class="section">
+
+  <h1>Produse</h1>
+  <p>Alege produsele dorite și adaugă-le în coș.</p>
+
+  <div id="controale" class="controls">
+
+    <input 
+      id="search" 
+      data-control="Căutare produs"
+      type="text" 
+      placeholder="Caută produs..." 
+      oninput="track('Căutare produs'); renderProducts();">
+
+    <select 
+      id="category" 
+      data-control="Filtru categorie"
+      onchange="track('Filtru categorie'); renderProducts();">
+      
+      <option value="toate">Toate categoriile</option>
+      <option value="telefon">Telefoane</option>
+      <option value="laptop">Laptopuri</option>
+      <option value="accesorii">Accesorii</option>
+
+    </select>
+
+  </div>
+
+  <div id="lista" class="grid"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>TechNova - Coș</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Acasă</a>
+  <a href="produse.html">Produse</a>
+  <a href="cos.html">Coș</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section class="section">
+  <h1>Coșul meu</h1>
+
+  <div id="cos"></div>
+
+  <h2>Finalizare comandă</h2>
+
+  <form onsubmit="return validateOrder()">
+    <input id="name" type="text" placeholder="Nume complet">
+    <input id="email" type="text" placeholder="Email">
+    <input id="phone" type="text" placeholder="Telefon">
+    <input id="address" type="text" placeholder="Adresă livrare">
+
+    <button type="submit">Trimite comanda</button>
+  </form>
+
+  <p id="err"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

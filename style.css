@@ -1,0 +1,155 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+  text-align: center;
+}
+
+/* NAVBAR */
+nav {
+  background: #111827;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #3b82f6;
+}
+
+/* HERO */
+.hero {
+  padding: 70px 20px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #6b7280;
+}
+
+/* SECTIONS */
+.section {
+  padding: 40px 20px;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 16px;
+  width: 260px;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+/* ICON */
+.product-icon {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+/* BUTTONS */
+button, .btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  margin-top: 10px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  background: #2563eb;
+  transform: scale(1.05);
+}
+
+/* INPUTS */
+input, select, textarea {
+  display: block;
+  width: 280px;
+  max-width: 90%;
+  padding: 10px;
+  margin: 10px auto;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+}
+
+textarea {
+  height: 100px;
+}
+
+/* COLOR PICKERS */
+input[type="color"] {
+  width: 70px;
+  height: 40px;
+  cursor: pointer;
+}
+
+/* CART */
+.cart-item {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px auto;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.total {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* ERRORS */
+#err, #contactErr {
+  color: red;
+  font-weight: bold;
+}
+
+/* STATS */
+.stat-row {
+  padding: 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* BIG CARD (contact) */
+.card.big {
+  width: 500px;
+  max-width: 90%;
+  margin: 20px auto;
+}
